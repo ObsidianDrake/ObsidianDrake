@@ -1,16 +1,15 @@
-## Hi there 👋
+<a href="https://obsidiandrake.me/"><img src="assets/about-me.svg" width="100%" alt="About Obsidian. I live and work in Hsinchu, love furry meetups, enjoy keeping busy, and am always up for an adventure somewhere new. Tech stack: Python, Node.js, React, Perl, Git, Linux, Docker, MySQL, and Redis. Click to open my personal website."></a>
 
-<!--
-**ObsidianDrake/ObsidianDrake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/contribution-drake.svg" width="100%" alt="GitHub Contribution">
 
-Here are some ideas to get you started:
+<img src="https://spotify.obsidiandrake.me/now-playing.svg" width="49%" alt="Now playing on Spotify"><img src="assets/life-goals.svg" width="49%" alt="Life Goals">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## My Travel Map
+
+<img src="assets/travel-map.svg" width="100%" alt="World Map">
+
+<!-- 有想分享的作品時，可用這個格式介紹：
+## 精選作品
+
+- [專案名稱](專案網址) — 我為誰解決了什麼問題。
 -->

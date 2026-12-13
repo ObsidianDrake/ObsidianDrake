@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 308" role="img" aria-labelledby="title desc">
+<title id="title">黑曜石的單板雪道</title>
+<desc id="desc">陽光照亮藍天與雪坡，雪道旁站著一個戴藍帽和紅圍巾的雪人，開放式吊椅沿鋼索從右下往左上移動，空中飄著細雪，黑曜石踩著單板由左向右滑過 GitHub 貢獻日曆，板後的方格泛起冰藍色雪光。藍色越深代表當天的貢獻越活躍。</desc>
+<style>
+.snow-far {animation:fall-far 11s linear infinite}
+.snow-near {animation:fall-near 7s linear infinite}
+@keyframes fall-far {to {transform:translate(12px,84px)}}
+@keyframes fall-near {to {transform:translate(24px,96px)}}
+.lift-line {animation:lift-left 16s linear infinite}
+@keyframes lift-left {to {transform:translate(-300px,-12px)}}
+.rider {animation:slide 10s linear infinite}
+.spark {opacity:0;animation:glow 10s linear infinite}
+@keyframes glow {0% {opacity:0} 1% {opacity:.9} 8%,100% {opacity:0}}
+@keyframes slide {
+{{slide}}
+}
+@media (prefers-reduced-motion:reduce){.lift-line,.rider,.spark,.snow-far,.snow-near{animation:none}.rider{transform:translate(450px,143px)}}
+</style>
+<defs>
+  <linearGradient id="sky" x2="0%" y2="100%">
+    <stop stop-color="#74b9df"/><stop offset=".55" stop-color="#daeff9"/><stop offset="1" stop-color="#fff"/>
+  </linearGradient>
+  <radialGradient id="sunlight">
+    <stop stop-color="#fff9d9" stop-opacity=".95"/><stop offset=".34" stop-color="#fff6d5" stop-opacity=".6"/><stop offset="1" stop-color="#fff9e2" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="piste" x2="0%" y2="100%">
+    <stop stop-color="#fff"/><stop offset=".72" stop-color="#f5fafe"/><stop offset="1" stop-color="#deeff9"/>
+  </linearGradient>
+  <g id="open-chair" stroke="#38586b" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-3 0h6 M0 1v8q0 2 -3 4l-8 6v13q0 3 4 3h18" fill="none" stroke-width="2"/>
+    <path d="M-11 22l20 1v5l-20 -1Z" fill="#638fa3" stroke-width="1"/>
+    <path d="M-10 32l18 1 5 -3 -19 -1Z" fill="#a9cada" stroke-width="1.2"/>
+    <path d="M-9 26l-4 3 20 2 3 -3 M4 32v6l-6 -1" fill="none" stroke-width="1.3"/>
+  </g>
+  <g id="fir">
+    <path fill="#739fb4" d="M0 -29 -5 -17 -3 -18 -8 -8 -5 -9 -11 0 10 0 5 -9 8 -8 3 -18 5 -17Z"/>
+    <path fill="#edf8ff" d="M0 -29 -5 -17 -1 -20 3 -18ZM-3 -15 -8 -8 -3 -10 2 -9Z"/>
+  </g>
+  <clipPath id="snow-boundary"><rect width="900" height="308" rx="16"/></clipPath>
+  <pattern id="fine-snow" patternUnits="userSpaceOnUse" width="147" height="84" patternTransform="matrix(1 0 0.142857143 1 0 0)">
+    <g fill="#ffffff" opacity=".48">
+      <circle cx="17" cy="12" r="1"/><circle cx="93" cy="28" r=".8"/>
+      <circle cx="54" cy="67" r="1.2"/><circle cx="133" cy="53" r=".7"/>
+    </g>
+  </pattern>
+  <pattern id="soft-snow" patternUnits="userSpaceOnUse" width="223" height="96" patternTransform="matrix(1 0 0.25 1 0 0)">
+    <g fill="#ffffff" opacity=".75">
+      <circle cx="36" cy="46" r="1.7"/><circle cx="164" cy="18" r="1.1"/>
+      <circle cx="104" cy="83" r="1.4"/>
+    </g>
+  </pattern>
+</defs>
+<g clip-path="url(#snow-boundary)" aria-hidden="true">
+  <rect width="900" height="308" fill="url(#sky)"/>
+  <circle cx="733" cy="48" r="108" fill="url(#sunlight)"/>
+  <circle cx="733" cy="48" r="18" fill="#fffbe5"/>
+  <path fill="#bfd9e9" d="M0 121 Q90 83 176 99 T343 95 Q450 53 534 81 T691 86 Q808 47 900 71 V175 H0Z"/>
+  <path fill="#f4faff" d="M0 131 Q110 88 211 110 T429 106 Q560 79 675 100 T900 90 V176 H0Z"/>
+  <g opacity=".82">
+    <use href="#fir" transform="translate(38 125) scale(.72)"/><use href="#fir" transform="translate(55 121) scale(.48)"/>
+    <use href="#fir" transform="translate(77 119) scale(.62)"/><use href="#fir" transform="translate(652 113) scale(.46)"/>
+    <use href="#fir" transform="translate(670 115) scale(.7)"/><use href="#fir" transform="translate(685 116) scale(.5)"/>
+    <use href="#fir" transform="translate(865 119) scale(.9)"/><use href="#fir" transform="translate(886 120) scale(.62)"/>
+  </g>
+  <path fill="url(#piste)" d="M0 122 C124 98 220 142 392 132 S690 100 900 121 V320 H0Z"/>
+  <path fill="none" stroke="#c4dfef" stroke-width="2" d="M-10 140 Q110 110 244 137 M563 127 Q730 105 914 132"/>
+  <path d="M0 20 L900 56" fill="none" stroke="#526f80" stroke-width="1.3"/>
+  <g class="lift-line">
+    <use href="#open-chair" x="100" y="24"/><use href="#open-chair" x="400" y="36"/>
+    <use href="#open-chair" x="700" y="48"/><use href="#open-chair" x="1000" y="60"/>
+  </g>
+  <g id="snowman" transform="translate(209 137)">
+    <ellipse cx="3" cy="1" rx="21" ry="3" fill="#92b9ce" opacity=".42"/>
+    <path d="M-10 -17l-10 -8 -2 -5m2 5 -5 -1m35 8 10 -10m-2 3 5 -1" fill="none" stroke="#705950" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cy="-11" rx="14" ry="12" fill="#e1f0f8" stroke="#a2c3d5"/>
+    <ellipse cx="-2" cy="-13" rx="10" ry="9" fill="#fbfdff"/>
+    <circle cy="-29" r="9" fill="#f4fbff" stroke="#a2c3d5"/>
+    <path d="M-8 -33a8 8 0 0 1 16 0Z" fill="#286c89"/>
+    <circle cx="-1" cy="-41" r="2.5" fill="#5aadc3"/>
+    <path d="M-9 -33h18" stroke="#58acc1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-7 -22q7 4 15 0m-2 1 3 7" fill="none" stroke="#cd584b" stroke-width="3.5" stroke-linecap="round"/>
+    <g fill="#26475a"><circle cx="-2" cy="-30" r="1"/><circle cx="4" cy="-30" r="1"/><circle cy="-14" r="1.3"/><circle cy="-8" r="1.3"/></g>
+    <path d="M1 -28l9 1 -9 2Z" fill="#ed934b"/>
+  </g>
+  <rect class="snow-far" x="-12" y="-84" width="912" height="404" fill="url(#fine-snow)"/>
+  <rect class="snow-near" x="-24" y="-96" width="924" height="416" fill="url(#soft-snow)"/>
+</g>
+<g transform="translate(0 100)">
+{{grid}}
+<g class="rider">
+<image x="-60" y="-112" width="120" height="120" href="data:image/png;base64,{{rider_png}}"/>
+</g>
+<g font-family="monospace" font-size="12" fill="#254d65">
+{{months}}
+</g>
+</g>
+</svg>

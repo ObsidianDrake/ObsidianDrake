@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-labelledby="title desc">
+  <title id="title">Life Goals</title>
+  <desc id="desc">A snowy mountain landscape. Life goals to be added.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0%" y2="100%">
+      <stop stop-color="#f7fbfd"/>
+      <stop offset="1" stop-color="#dceef7"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="336" height="336" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="336" height="336" fill="url(#sky)"/>
+    <circle cx="259" cy="169" r="28" fill="#fde0ae"/>
+    <path d="M0 274 68 213 111 247 200 150 336 275V336H0Z" fill="#a6cddd"/>
+    <path d="m165 188 35-38 46 42-30-12-9 10-15-14Z" fill="#f8fdff"/>
+    <path d="M0 309 104 269 177 295 264 238 336 286V336H0Z" fill="#6d9eb4"/>
+    <path d="M0 333q86-42 172-11t164-17v31H0Z" fill="#426e86"/>
+    <path d="M201 150v-22l20 5-20 6" fill="#36788b" stroke="#36788b" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+  <rect x=".5" y=".5" width="335" height="335" rx="20" fill="none" stroke="#c6dbe8"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="22" y="65" fill="#142f42" font-size="25" font-weight="720">Life Goals</text>
+    <path d="M22 88h292" stroke="#c9dce9"/>
+    <text x="22" y="119" fill="#496679" font-size="15">To be added</text>
+  </g>
+</svg>
