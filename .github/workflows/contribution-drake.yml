@@ -3,7 +3,12 @@ name: Refresh contribution drake
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 16 * * *'
+    - cron: '17 16,22,4,10 * * *'
+  push:
+    paths:
+      - '.github/workflows/contribution-drake.yml'
+      - 'scripts/update-calendar.py'
+      - 'scripts/contribution-drake.svg.in'
 
 permissions:
   contents: write
