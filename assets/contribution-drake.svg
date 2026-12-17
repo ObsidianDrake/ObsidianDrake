@@ -378,8 +378,8 @@
 <rect x="368" y="144" width="12" height="12" rx="3" fill="#e4f0f7"/>
 <rect class="spark" style="animation-delay:-5.745s" x="367" y="143" width="14" height="14" rx="3" fill="#ffffff"/>
 <rect x="384" y="48" width="12" height="12" rx="3" fill="#abcfe4"/>
-<rect x="384" y="64" width="12" height="12" rx="3" fill="#abcfe4"/>
-<rect x="384" y="80" width="12" height="12" rx="3" fill="#abcfe4"/>
+<rect x="384" y="64" width="12" height="12" rx="3" fill="#e4f0f7"/>
+<rect x="384" y="80" width="12" height="12" rx="3" fill="#e4f0f7"/>
 <rect x="384" y="96" width="12" height="12" rx="3" fill="#e4f0f7"/>
 <rect x="384" y="112" width="12" height="12" rx="3" fill="#e4f0f7"/>
 <rect x="384" y="128" width="12" height="12" rx="3" fill="#e4f0f7"/>
